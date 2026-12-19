@@ -78,7 +78,7 @@ Version (&gt;=)| Change
   
 #### Download Zip-file  
 Github: [UnicodeTable.zip](https://github.com/jvr-ks/UnicodeTable/raw/main/UnicodeTable.zip)  
-The zip-files don't contain any source-code!  
+The zip file don't contain the source code!  
   
 #### License: GNU GENERAL PUBLIC LICENSE  
 Please take a look at [license.txt](https://github.com/jvr-ks/UnicodeTable/raw/main/license.txt)  

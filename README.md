@@ -78,7 +78,7 @@ Version (&gt;=)| Change
   
 #### Download Zip-file  
 Github: [UnicodeTable.zip](https://github.com/jvr-ks/UnicodeTable/raw/main/UnicodeTable.zip)  
-The zip-files don't contain any source-code!  
+The zip file don't contain the source code!  
   
 #### License: GNU GENERAL PUBLIC LICENSE  
 Please take a look at [license.txt](https://github.com/jvr-ks/UnicodeTable/raw/main/license.txt)  
@@ -110,4 +110,4 @@ OR PERFORMANCE OF THIS SOFTWARE.
 <a name="virusscan">  
 
 ##### Virusscan at Virustotal 
-[UnicodeTable.exe 64bit-exe](https://www.virustotal.com/gui/url/991fc18082b9d0fa55a80ff69d77bcbb3cc59738a3120a7698d1bed6246efb6e/detection/u-991fc18082b9d0fa55a80ff69d77bcbb3cc59738a3120a7698d1bed6246efb6e-1796398868)
+[UnicodeTable.exe 64bit-exe](https://www.virustotal.com/gui/url/991fc18082b9d0fa55a80ff69d77bcbb3cc59738a3120a7698d1bed6246efb6e/detection/u-991fc18082b9d0fa55a80ff69d77bcbb3cc59738a3120a7698d1bed6246efb6e-1797704629)
